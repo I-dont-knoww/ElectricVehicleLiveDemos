@@ -1,0 +1,21 @@
+---
+Language: Cpp
+BasedOnStyle: Google
+AccessModifierOffset: -4
+AllowShortCaseLabelsOnASingleLine: true
+AllowShortIfStatementsOnASingleLine: AllIfsAndElse
+BreakConstructorInitializers: BeforeColon
+ColumnLimit: 100
+ConstructorInitializerAllOnOneLineOrOnePerLine: true
+Cpp11BracedListStyle: false
+FixNamespaceComments: true
+IncludeBlocks: Preserve
+IndentCaseLabels: false
+IndentRequiresClause: false
+IndentWidth: 4
+NamespaceIndentation: None
+PenaltyBreakAssignment: 21
+RequiresClausePosition: OwnLineWithBrace
+ShortNamespaceLines: 0
+WrapNamespaceBodyWithEmptyLines: Never
+...
